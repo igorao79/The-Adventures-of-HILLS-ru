@@ -1,111 +1,131 @@
-# The Adventures of HILLS — Русский перевод / Russian Translation
+# The Adventures of HILLS - Русский перевод / Russian Translation
 
 ---
 
 ## 🇷🇺 Русский
 
-> ⚠️ **Перевод не завершён и не является точным.**
-> Он создан с помощью ИИ (Claude Haiku) и содержит неточности, особенно в диалогах и именах. Работа над переводом продолжается — обновления будут выходить по мере готовности.
+> ⚠️ **Перевод не завершён и не является точным.**  
+> Он создан с помощью ИИ и может содержать неточности, особенно в диалогах и именах. Работа над переводом продолжается.
+
+### Что лежит в репозитории
+
+- `The Adventures of HILLS - RU Patcher.exe` — автономный патчер для установки перевода без консоли
+- `main.csv` — файл перевода для ручной установки
 
 ### Статус перевода
 
 | Раздел | Готовность |
 |---|---|
-| Интерфейс (меню, статы, системные строки) | ✅ 100% |
-| Имена персонажей | ✅ 100% |
-| Диалоги и сюжет | ✅ ~99% |
-| Описания предметов и умений | ✅ ~99% |
+| Интерфейс (меню, статы, системные строки) | 100% |
+| Имена персонажей | 100% |
+| Диалоги и сюжет | ~99% |
+| Описания предметов и умений | ~99% |
 
-### Установка
+### Установка через патчер
 
-1. **Найди папку с игрой в Steam:**
-   - Steam → библиотека → ПКМ на игре → *Управление* → *Просмотреть локальные файлы*
-   - Обычный путь: `C:\Program Files (x86)\Steam\steamapps\common\The Adventures of HILLS\`
+1. Скачай репозиторий через **Code → Download ZIP** и распакуй архив.
+2. Запусти `The Adventures of HILLS - RU Patcher.exe`.
+3. Патчер сам попробует найти папку игры в Steam.
+4. Если игра не найдена автоматически, укажи папку вручную.
+5. Нажми **INSTALL RUSSIAN TRANSLATION**.
+6. После установки запусти игру и выбери язык **RU** в `Options → Language`.
 
-2. **Сделай резервную копию:**
-   ```
-   www\locales\main.csv  →  скопируй рядом как  main.csv.bak
-   ```
+Обычно игра находится здесь:
 
-3. **Скачай файл перевода:**
-   - Нажми **Code → Download ZIP** на этой странице
-   - Или скачай напрямую файл [`main.csv`](./main.csv)
+```text
+C:\Program Files (x86)\Steam\steamapps\common\The Adventures of HILLS\
+```
 
-4. **Замени файл:**
-   ```
-   Скопируй скачанный main.csv  в  www\locales\main.csv  (с заменой)
-   ```
+Что делает патчер:
 
-5. **Запусти патчер:**
-   - `The Adventures of HILLS - RU Patcher.exe`
-   - `main.csv` оставлен рядом на случай ручной установки
+- создает резервную копию оригинального `www\locales\main.csv`
+- заменяет `www\locales\main.csv` на перевод
+- обновляет `www\js\plugins.js`
+- сбрасывает сохранённый язык, чтобы русский появился сразу
 
-6. **Выбери русский язык в игре:**
-   - Запусти игру → Options → Language → **RU**
+### Ручная установка
 
-### Откат к оригиналу
-Переименуй `main.csv.bak` обратно в `main.csv`.
+Если не хочешь использовать патчер:
+
+1. Открой папку игры.
+2. Сделай резервную копию `www\locales\main.csv`.
+3. Скопируй `main.csv` из этого репозитория в `www\locales\main.csv` с заменой.
+4. При необходимости вручную верни оригинальный `plugins.js` или используй патчер, потому что для полного включения русского он тоже обновляет `www\js\plugins.js`.
+
+### Откат
+
+Чтобы вернуть оригинал:
+
+1. Восстанови резервную копию `www\locales\main.csv`.
+2. Если использовался патчер, возьми резервные файлы из папки `_backup_before_ru_patch` внутри папки игры.
 
 ---
 
 ## 🇬🇧 English
 
-> ⚠️ **This translation is incomplete and not fully accurate.**
-> It was created using AI (Claude Haiku by Anthropic) and may contain errors, especially in dialogue and character names. Work is ongoing — updates will be released as progress is made.
+> ⚠️ **This translation is incomplete and not fully accurate.**  
+> It was created with AI assistance and may contain mistakes, especially in dialogue and character names. Work is still in progress.
 
-### Translation Status
+### Repository contents
+
+- `The Adventures of HILLS - RU Patcher.exe` — standalone patcher with no console window
+- `main.csv` — translation file for manual installation
+
+### Translation status
 
 | Section | Progress |
 |---|---|
-| UI (menus, stats, system strings) | ✅ 100% |
-| Character names | ✅ 100% |
-| Dialogues & story | ✅ ~99% |
-| Item & skill descriptions | ✅ ~99% |
+| UI (menus, stats, system strings) | 100% |
+| Character names | 100% |
+| Dialogues and story | ~99% |
+| Item and skill descriptions | ~99% |
 
-### Installation
+### Installation with patcher
 
-1. **Find the game folder in Steam:**
-   - Steam → Library → Right-click the game → *Manage* → *Browse local files*
-   - Typical path: `C:\Program Files (x86)\Steam\steamapps\common\The Adventures of HILLS\`
+1. Download the repository with **Code → Download ZIP** and extract it.
+2. Run `The Adventures of HILLS - RU Patcher.exe`.
+3. The patcher will try to detect the Steam game folder automatically.
+4. If it cannot find the game, select the folder manually.
+5. Click **INSTALL RUSSIAN TRANSLATION**.
+6. Launch the game and select **RU** in `Options → Language`.
 
-2. **Back up the original file:**
-   ```
-   www\locales\main.csv  →  copy it as  main.csv.bak  in the same folder
-   ```
+Typical game path:
 
-3. **Download the translation file:**
-   - Click the green **Code → Download ZIP** button on this page
-   - Or download [`main.csv`](./main.csv) directly
+```text
+C:\Program Files (x86)\Steam\steamapps\common\The Adventures of HILLS\
+```
 
-4. **Replace the file:**
-   ```
-   Copy the downloaded main.csv  into  www\locales\main.csv  (overwrite)
-   ```
+What the patcher does:
 
-5. **Launch the patcher:**
-   - `The Adventures of HILLS - RU Patcher.exe`
-   - `main.csv` is kept next to it as a manual fallback
+- creates a backup of the original `www\locales\main.csv`
+- replaces `www\locales\main.csv` with the translation
+- updates `www\js\plugins.js`
+- resets the saved language so Russian appears immediately
 
-6. **Select Russian in-game:**
-   - Launch the game → Options → Language → **RU**
+### Manual installation
 
-### Reverting to original
-Rename `main.csv.bak` back to `main.csv`.
+If you do not want to use the patcher:
+
+1. Open the game folder.
+2. Back up `www\locales\main.csv`.
+3. Copy `main.csv` from this repository to `www\locales\main.csv` and overwrite it.
+4. For full Russian support, note that the patcher also updates `www\js\plugins.js`.
+
+### Reverting
+
+To revert to the original files:
+
+1. Restore your backup of `www\locales\main.csv`.
+2. If you used the patcher, restore files from `_backup_before_ru_patch` inside the game folder.
 
 ---
 
 ## Technical notes
 
-Translation generated via **Claude Haiku (Anthropic)**:
-- Character names manually transliterated (Hills → Хиллс, Dune → Дюн, etc.)
-- Game stat abbreviations (ATK, DEF, SPD…) translated via a static dictionary
-- RPG Maker escape codes (`\C[N]`, `\V[N]`, etc.) preserved as-is
-- 18+ content translated without censorship
+- The translation file is distributed as `main.csv`
+- The standalone patcher is distributed as `The Adventures of HILLS - RU Patcher.exe`
+- The game belongs to its original authors
 
 ## Contributing
 
-Found an error? Open an [Issue](../../issues) or Pull Request — corrections are welcome.
-
----
-
-*The game belongs to its authors. This repository contains only the localization file.*
+If you find errors in the translation, feel free to open an Issue or Pull Request.
