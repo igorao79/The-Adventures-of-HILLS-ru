@@ -36,7 +36,11 @@
    Скопируй скачанный main.csv  в  www\locales\main.csv  (с заменой)
    ```
 
-5. **Выбери русский язык в игре:**
+5. **Запусти патчер:**
+   - `The Adventures of HILLS - RU Patcher.exe`
+   - `main.csv` оставлен рядом на случай ручной установки
+
+6. **Выбери русский язык в игре:**
    - Запусти игру → Options → Language → **RU**
 
 ### Откат к оригиналу
@@ -78,7 +82,11 @@
    Copy the downloaded main.csv  into  www\locales\main.csv  (overwrite)
    ```
 
-5. **Select Russian in-game:**
+5. **Launch the patcher:**
+   - `The Adventures of HILLS - RU Patcher.exe`
+   - `main.csv` is kept next to it as a manual fallback
+
+6. **Select Russian in-game:**
    - Launch the game → Options → Language → **RU**
 
 ### Reverting to original
